@@ -24,3 +24,16 @@ B10a 判据 (|slope| 同量级<0.5 差且 R2>=0.95):
   Tmedian: mean slope -3.757 vs Tmean -2.615 -> CHECK
   Tlogmean: mean slope -3.213 vs Tmean -2.615 -> CHECK
   Tlowmass: mean slope -4.000 vs Tmean -2.615 -> CHECK
+
+## M8: independent-criterion miss-ratio protocol (referee round 2)
+
+First-half training / second-half evaluation (1.5M requests each); all sizes 1.
+
+| k (frac) | static LFU hit | LRU hit | Belady MIN hit | LFU-MIN (pp) | LRU-MIN (pp) |
+|---|---|---|---|---|---|
+| 1,907 (1%) | 0.7366 | 0.6742 | 0.7923 | -5.57 | -11.81 |
+| 9,538 (5%) | 0.8513 | 0.8089 | 0.8839 | -3.27 | -7.50 |
+| 19,077 (10%) | 0.8890 | 0.8582 | 0.9081 | -1.91 | -4.98 |
+| 38,154 (20%) | 0.9167 | 0.8932 | 0.9182 | -0.15 | -2.50 |
+
+Frequency-ranked selection runs 0.15-5.6 pp below the offline-optimal ceiling (Belady MIN), while recency (LRU) trails by 2.5-11.8 pp; the frequency set beats LRU by 3-6 pp (the two mechanisms are distinct on this trace).
