@@ -80,3 +80,10 @@ directly as the source distribution p(x) for the rate-distortion analysis.
 - `experiments/et_rebuild_20260910/`, `data/et_rebuild_20260910/` — the
   ET5/ET6/ET7 rebuild scripts, terminal-state trajectories and run logs
   (paths as cited in the manuscript's Data Availability).
+
+## Figure rebuild and baseline checks (referee-requested)
+
+- 'b7b12_checks/fig1_redraw.py' - rebuilds the T*-law figure from the multi-seed sweep (means +- 95% bootstrap CI, break-region shading).
+- 'b7b12_checks/b8_b10_offline.py', 'b8b_b10a_fix.py' - selection baselines (random / frequency / top-k), boundary-hazard audit, activity-statistic invariance, and the birth/elimination bookkeeping checks described in the Methods.
+- 'b7b12_checks/b11_analysis.py' - external-trace transfer check (selection gap and persistence-count band) on the Wikimedia 2007 CDN trace (public: cacheMon/cache_dataset on AWS Open Data, cache_dataset_txt/2007_wiki/, 1% sample).
+- 'b7b12_checks/RESULTS.md' - measured outputs of the above.
