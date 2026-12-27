@@ -1,0 +1,125 @@
+{
+  "protocol": "Deterministic substrate run: 20,000 steps, bounded concept store, arrival rate 500, decay + threshold-elimination at life-theta = theta, per-step fluctuation and terminal-state logging. Fusion world, seed 42.",
+  "data_version": "Current codebase (2026-09-05 production configuration); re-verified 2026-09-07",
+  "rerun_date": "2026-09-07",
+  "temperature_law": {
+    "slope": -2.693512658227847,
+    "intercept": 0.8381060126582274,
+    "r2": 0.9854159225222726,
+    "corr": -0.9926811786884409,
+    "n_points": 8
+  },
+  "points": [
+    {
+      "theta": 0.01,
+      "concepts": 426,
+      "avg": 0.179,
+      "T*": 0.8209,
+      "T*_v2": 0.0769,
+      "born": 425,
+      "dead": 342,
+      "frozen": 296,
+      "P": 0.04005,
+      "born_ev": 457.0,
+      "dead_ev": 344.0
+    },
+    {
+      "theta": 0.02,
+      "concepts": 418,
+      "avg": 0.222,
+      "T*": 0.7779,
+      "T*_v2": 0.0,
+      "born": 417,
+      "dead": 361,
+      "frozen": 318,
+      "P": 0.04055,
+      "born_ev": 447.0,
+      "dead_ev": 364.0
+    },
+    {
+      "theta": 0.03,
+      "concepts": 431,
+      "avg": 0.25,
+      "T*": 0.7499,
+      "T*_v2": 0.0,
+      "born": 430,
+      "dead": 367,
+      "frozen": 318,
+      "P": 0.0421,
+      "born_ev": 469.0,
+      "dead_ev": 373.0
+    },
+    {
+      "theta": 0.05,
+      "concepts": 488,
+      "avg": 0.31,
+      "T*": 0.6898,
+      "T*_v2": 0.0,
+      "born": 485,
+      "dead": 431,
+      "frozen": 363,
+      "P": 0.0486,
+      "born_ev": 540.0,
+      "dead_ev": 432.0
+    },
+    {
+      "theta": 0.08,
+      "concepts": 611,
+      "avg": 0.386,
+      "T*": 0.6142,
+      "T*_v2": 0.084,
+      "born": 610,
+      "dead": 594,
+      "frozen": 492,
+      "P": 0.0647,
+      "born_ev": 698.0,
+      "dead_ev": 596.0
+    },
+    {
+      "theta": 0.1,
+      "concepts": 923,
+      "avg": 0.383,
+      "T*": 0.6171,
+      "T*_v2": 0.0,
+      "born": 922,
+      "dead": 925,
+      "frozen": 823,
+      "P": 0.09665,
+      "born_ev": 1008.0,
+      "dead_ev": 925.0
+    },
+    {
+      "theta": 0.15,
+      "concepts": 594,
+      "avg": 0.59,
+      "T*": 0.4095,
+      "T*_v2": 0.0,
+      "born": 593,
+      "dead": 611,
+      "frozen": 498,
+      "P": 0.06505,
+      "born_ev": 690.0,
+      "dead_ev": 611.0
+    },
+    {
+      "theta": 0.2,
+      "concepts": 996,
+      "avg": 0.698,
+      "T*": 0.3017,
+      "T*_v2": 0.0,
+      "born": 995,
+      "dead": 1114,
+      "frozen": 851,
+      "P": 0.1177,
+      "born_ev": 1241.0,
+      "dead_ev": 1113.0
+    }
+  ],
+  "rd_source": {
+    "protocol": "fusion 5000 \u6b65 \u03b8=0.05 seed42 (c234 \u540c\u6b3e, 09-01 \u5ba1\u8ba1\u786e\u8ba4\u7684 302 \u6982\u5ff5\u6e90)",
+    "concepts": 302,
+    "H_X": 7.8503,
+    "T*": 0.5511,
+    "note": "\u8bba\u6587 R(D) \u7684 302 \u6982\u5ff5/7.850 \u7ec8\u7aef\u5e93 = 5000 \u6b65\u77ac\u6001\u542b\u51bb\u7ed3\u5168\u5e93 (\u975e 20000 \u6b65\u7a33\u6001 488)"
+  }
+}

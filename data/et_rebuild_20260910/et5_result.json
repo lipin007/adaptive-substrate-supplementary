@@ -1,0 +1,17 @@
+{
+  "label": "ET5 rebuild: 20000-step fusion seed42 (paper protocol)",
+  "source": "/tmp/et5_full_act.tsv",
+  "n_individuals_total": 488,
+  "n_individuals_used": 488,
+  "n_observation_points": 400,
+  "CV_individual_time_avg": 0.7187956365005763,
+  "CV_population_mean_over_time": 0.2962875053065831,
+  "divergence_ratio": 2.426007251830628,
+  "individual_max_min_ratio": 7.182523680762263,
+  "paper_target": {
+    "CV_individual": 0.718,
+    "CV_population": 0.296,
+    "divergence": 2.4,
+    "n_individuals": 484
+  }
+}

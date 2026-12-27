@@ -1,0 +1,27 @@
+{
+  "title": "Data and reproduction scripts: What Does an Adaptive Substrate Maximize? Power, Fidelity, and the Dissolution of Extremal Principles",
+  "creators": [
+    {
+      "name": "Li Pin",
+      "affiliation": "Dengzhou Lipin Artificial Intelligence Technology Co., Ltd. (邓州市李品人工智能科技有限公司), Dengzhou, Henan, China",
+      "orcid": "0009-0004-9509-9644"
+    }
+  ],
+  "description": "Full reproduction package for the manuscript: rate-distortion bound evaluation, production-gap measurement, multi-seed threshold sweeps (B5), consolidation-cap sensitivity (B6), ascendency flow-network trajectories (B3/B3C), analysis scripts and the number-level provenance table. Every reported number maps to an evidence file and a released script (PROVENANCE.md).",
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "adaptive substrate",
+    "extremal principles",
+    "rate-distortion",
+    "ascendency",
+    "information metabolism",
+    "open data"
+  ],
+  "related_identifiers": [
+    {
+      "relation": "isSupplementTo",
+      "identifier": "https://github.com/lipin007/adaptive-substrate-supplementary",
+      "resource_type": "other"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "protocol": "2000 steps, fusion, 6 seeds, code = commit 78b50a1 worktree",
+  "baseline_commit": "78b50a1",
+  "arms": {
+    "ctrl": "--no-comb-key",
+    "layer": "--no-gov-signal",
+    "gov": "default"
+  },
+  "rows": [
+    {
+      "seed": 1,
+      "ctrl": 611153,
+      "layer": 638952,
+      "gov": 102311,
+      "delta_pct_vs_ctrl": -83.2593474956353
+    },
+    {
+      "seed": 2,
+      "ctrl": 403853,
+      "layer": 538492,
+      "gov": 115705,
+      "delta_pct_vs_ctrl": -71.34972378563488
+    },
+    {
+      "seed": 3,
+      "ctrl": 518277,
+      "layer": 158330,
+      "gov": 33437,
+      "delta_pct_vs_ctrl": -93.54843066545496
+    },
+    {
+      "seed": 7,
+      "ctrl": 384723,
+      "layer": 312682,
+      "gov": 25292,
+      "delta_pct_vs_ctrl": -93.42591942774412
+    },
+    {
+      "seed": 42,
+      "ctrl": 293509,
+      "layer": 269289,
+      "gov": 43698,
+      "delta_pct_vs_ctrl": -85.11187050482268
+    },
+    {
+      "seed": 123,
+      "ctrl": 348674,
+      "layer": 368970,
+      "gov": 326162,
+      "delta_pct_vs_ctrl": -6.456460762775544
+    }
+  ],
+  "mean_ctrl": 426698.1666666667,
+  "mean_layer": 381119.1666666667,
+  "mean_gov": 107767.5,
+  "delta_pct_gov_vs_ctrl": -74.7438568011971,
+  "seeds_improved": 6,
+  "paper_target": {
+    "mean_ctrl": 427000,
+    "mean_gov": 108000,
+    "delta_pct": -74.7,
+    "seeds_improved": 6
+  }
+}
