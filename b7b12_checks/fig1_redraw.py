@@ -38,14 +38,14 @@ ax.errorbar(xs, [mean_P[x] for x in xs],
             yerr=[[mean_P[x]-lo_P[x] for x in xs], [hi_P[x]-mean_P[x] for x in xs]],
             fmt="o", color="tab:blue", ms=5.5, lw=1.6, capsize=3, zorder=3,
             label="per-theta mean +/- 95% bootstrap CI")
-ax.axvspan(0.08, 0.30, color="tab:orange", alpha=0.10, zorder=0,
-           label="break region (LOO 0.08-0.30)")
-ax.axvline(0.20, color="tab:orange", ls="--", lw=1.1, zorder=2)
+ax.axvspan(0.08, 0.20, color="tab:orange", alpha=0.10, zorder=0,
+           label="break region (LOO 0.08-0.20)")
+ax.axvline(0.15, color="tab:orange", ls="--", lw=1.1, zorder=2)
 ax.plot([0.05], [mean_P[0.05]], marker="o", ms=11, mfc="none", mec="crimson", mew=1.8, zorder=4,
         label="default operating point")
 ax.annotate("rising branch", xy=(0.09, 0.028), xytext=(0.10, 0.022),
             fontsize=9, color="0.25")
-ax.annotate("near-flat beyond break region", xy=(0.33, 0.066), xytext=(0.33, 0.066),
+ax.annotate("broad maximum 0.30-0.60 (peak unresolved)", xy=(0.30, 0.066), xytext=(0.30, 0.066),
             fontsize=9, color="0.25")
 ax.set_xlabel("Elimination threshold $\\theta$", fontsize=11)
 ax.set_ylabel("Metabolic power $P$ (events per step)", fontsize=11)

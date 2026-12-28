@@ -53,3 +53,15 @@
 1. 补丁零影响证：CAP_M/FLUCT_TRANS env 未设=原行为（各批 control 门逐位 PASS 记录在任务书）
 2. 全链重跑：`run_b5.sh`/`run_b6.sh`/`run_b3.sh`/`run_b3c.sh`（20000 步×fusion×显式 seed；b5 17.5h/8 并发，其余各 ~1h）
 3. 提取→分析：extract → stats/analyze 脚本（上表命令）
+
+## 增补（2026-12-28 修订批）
+
+| 数字 | 证据文件 | 脚本 | 命令 |
+|---|---|---|---|
+| θ_eff 分布/占空比 29.5-35.8%/mean 2.13×θ/q75=4θ | teff_summary.tsv | run_b5ext.sh（THETA_EFF_TRACE） | 见 B5 任务书增补段 |
+| (s,n) 带表 12 点（带内仅 n≤500；2.7-200×） | b7b12_checks/sn_band_table.txt | b7b12_checks/sn_band_table.py | `python3 sn_band_table.py <wiki2007_prefix96M.csv.zst>` |
+| size 全 1 实证（3M 行） | b7b12_checks/sn_band_table.txt 首行 | 同上 | 同上 |
+| 65-run Δ 分布（deciles −0.125~+0.0005；41/19/5） | b7b12_checks/b8_multiseed_delta.csv | b7b12_checks/b8b_b10a_fix.py | `python3 b8b_b10a_fix.py` |
+| 13 点 P 均值+SD（逐种子直算） | b5_results.csv | b5_stats.py | `python3 b5_stats.py` |
+| 逐种子窗口流（event frame 4 窗） | b5_multiseed run dirs（fluct.tsv，见 per-step 轨迹归档） | 内联统计（台账第十二节记推导） | — |
+| T* vertex bootstrap CI −2.7~+0.19 | 同上 | 内联统计（10,000 seed resamples） | — |

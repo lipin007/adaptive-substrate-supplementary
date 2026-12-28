@@ -1,0 +1,16 @@
+case         nwin  rho(fidelity) p     |i-pass|  rho(time)  |ii-pass|  A/C_final  A/C_max
+s43_t0.05   10  +0.164    0.6560  fail   +0.455   PASS    0.2808   0.3852
+s43_t0.10   10  +0.139    0.7104  fail   +0.455   PASS    0.2808   0.3852
+s43_t0.20   10  +0.418    0.2504  fail   -0.406   PASS    0.2733   0.3852
+s44_t0.05   10  +0.833    0.0038  PASS   -0.879   PASS    0.2830   0.3791
+s44_t0.10   10  -0.164    0.6578  fail   -0.103   PASS    0.2855   0.3791
+s44_t0.20   10  +0.103    0.7822  fail   -0.297   PASS    0.2845   0.3791
+s45_t0.05   10  +0.321    0.3630  fail   +0.212   PASS    0.2846   0.3765
+s45_t0.10   10  -0.430    0.2130  fail   +0.394   PASS    0.2894   0.3765
+s45_t0.20   10  -0.394    0.2600  fail   +0.418   PASS    0.2873   0.3765
+
+(i) fidelity-axis monotone: 1/9 (declared fraction 90% -> need >=8/9)
+(i) verdict: BREAKS in this family (per refutation clause)
+(ii) not maximized at s*: 9/9 -> HOLDS
+[secondary] time-axis |rho|>=0.65 count: 1/9 (reported, not the claim axis)
+B5 s43_t0.05: (20000, 520, 443, 399) | B3C: (20000, 520, 443, 399) -> PASS
