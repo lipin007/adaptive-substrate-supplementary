@@ -65,3 +65,9 @@
 | 13 点 P 均值+SD（逐种子直算） | b5_results.csv | b5_stats.py | `python3 b5_stats.py` |
 | 逐种子窗口流（event frame 4 窗） | b5_multiseed run dirs（fluct.tsv，见 per-step 轨迹归档） | 内联统计（台账第十二节记推导） | — |
 | T* vertex bootstrap CI −2.7~+0.19 | 同上 | 内联统计（10,000 seed resamples） | — |
+
+## 2026-12-28 figure cosmetic sync
+
+- fig_et_verdict: panel (b) turning-point annotation repositioned in-bounds (was clipped at the right edge)
+- make_figs_et_v7.py 图5 block: panel (a) value labels given headroom (label was colliding with the panel title)
+- All data, numbers and analyses unchanged.

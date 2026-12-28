@@ -70,8 +70,8 @@ xg = np.linspace(min(xt)-0.02, max(xt)+0.02, 100)
 bx.plot(xg, np.polyval(coef, xg), "--", color="0.35", lw=1.2, zorder=2,
         label="quadratic fit on means")
 vx = -coef[1]/(2*coef[0])
-bx.annotate(f"turning point $T^*$={vx:.1f}: outside sampled range", xy=(0.52, 0.118),
-            xytext=(0.52, 0.118), fontsize=8.5, color="0.25")
+bx.annotate(f"turning point $T^*$={vx:.1f}: outside sampled range", xy=(0.195, 0.010),
+            xytext=(0.195, 0.010), fontsize=8.5, color="0.25")
 bx.plot([mean_T[0.05]], [mean_P[0.05]], marker="o", ms=11, mfc="none", mec="crimson", mew=1.8, zorder=4,
         label="default operating point")
 bx.set_xlabel("Steady-state temperature $T^*$", fontsize=11)

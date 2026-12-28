@@ -324,6 +324,7 @@ ax1.bar(labels, vals, color=['#c0392b', '#27ae60'], width=0.5)
 ax1.set_yscale('log')
 ax1.set_ylabel('Mean observations per concept\n(log scale, 5,000-step production run)')
 ax1.set_title('(a) Extinction = low-observation tail\n(13× differential, 2026-09-07 rerun)')
+ax1.set_ylim(top=max(vals) * 4.5)
 for i, v in enumerate(vals):
     ax1.text(i, v * 1.5, f'{v:.2f}', ha='center', fontsize=9)
 # (localized)
